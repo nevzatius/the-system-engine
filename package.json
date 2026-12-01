@@ -1,0 +1,15 @@
+{
+  "name": "the-system-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Code-driven Three.js mini-series engine: procedural city, continuous camera, frame-accurate rendering, procedural score.",
+  "license": "MIT",
+  "scripts": {
+    "preview": "node motor/onizle.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "25.18.1",
+    "three": "0.187.0"
+  }
+}

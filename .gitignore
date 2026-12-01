@@ -1,0 +1,13 @@
+node_modules/
+cikti/
+tmp/
+araclar/
+.env
+.env.*
+*.mp4
+*.wav
+*.mid
+*.sf2
+*.sf3
+*.bak
+__pycache__/
